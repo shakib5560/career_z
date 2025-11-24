@@ -1,4 +1,4 @@
-# 🚀 Career_Z – AI-Powered Career Recommendation CLI (C++ + Groq + NeonDB)
+# Career_Z – AI-Powered Career Recommendation CLI (C++ + Groq + NeonDB)
 
 [![C++](https://img.shields.io/badge/C%2B%2B-17-blue)](https://isocpp.org/) 
 [![Groq](https://img.shields.io/badge/Groq-API-orange)](https://groq.com/)
